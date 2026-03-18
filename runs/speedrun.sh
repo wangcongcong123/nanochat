@@ -95,3 +95,4 @@ torchrun --standalone --nproc_per_node=8 -m scripts.chat_eval -- -i sft
 # Generate the full report by putting together all the sections
 # report.md is the output and will be copied to current directory for convenience
 python -m nanochat.report generate
+ 
